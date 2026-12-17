@@ -69,3 +69,19 @@ input[type='range']::-moz-range-thumb {
   -webkit-overflow-scrolling: touch;
   touch-action: pan-x pan-y;
 }
+
+.action {
+  @apply h-11 rounded-xl bg-night-800 text-sm text-moon-100 touch-manipulation;
+}
+
+.step {
+  @apply h-9 w-9 rounded-lg bg-night-700 text-lg leading-none text-moon-100 touch-manipulation;
+}
+
+.export {
+  @apply flex h-14 items-center justify-between rounded-2xl bg-night-800 px-4 text-left text-sm touch-manipulation disabled:opacity-50;
+}
+
+.export span {
+  @apply text-xs text-amber-300;
+}
