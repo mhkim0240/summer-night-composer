@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #070b16;
+  color: #f6f1e7;
+  font-family: system-ui, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+  user-select: none;
+}
+
+input,
+textarea,
+button {
+  font-family: inherit;
+}
+
+/* Comfortable range sliders for touch. */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 28px;
+  background: transparent;
+  width: 100%;
+}
+
+input[type='range']::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: #31406a;
+}
+
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  margin-top: -8px;
+  border-radius: 999px;
+  background: #f3c98a;
+  border: 2px solid #0c1224;
+  box-shadow: 0 0 0 1px rgba(243, 201, 138, 0.4);
+}
+
+input[type='range']::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: #31406a;
+}
+
+input[type='range']::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #f3c98a;
+  border: 2px solid #0c1224;
+}
+
+.roll-scroll {
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+}
+
+.action {
+  @apply h-11 rounded-xl bg-night-800 text-sm text-moon-100 touch-manipulation;
+}
+
+.step {
+  @apply h-9 w-9 rounded-lg bg-night-700 text-lg leading-none text-moon-100 touch-manipulation;
+}
+
+.export {
+  @apply flex h-14 items-center justify-between rounded-2xl bg-night-800 px-4 text-left text-sm touch-manipulation disabled:opacity-50;
+}
+
+.export span {
+  @apply text-xs text-amber-300;
+}
