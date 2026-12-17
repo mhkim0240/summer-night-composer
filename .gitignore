@@ -1,0 +1,18 @@
+node_modules
+dist
+.DS_Store
+*.local
+.idea
+.vscode
+*.apk
+coverage
+.capacitor
+
+# Android / Gradle
+android/.gradle
+android/build
+android/app/build
+android/local.properties
+android/captures
+android/.idea
+*.iml
